@@ -1,2 +1,2 @@
 # PRAISE
-Home location for all my studies within Github.
+Home location for all my studies at Solavise technology institute.
